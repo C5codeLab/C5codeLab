@@ -43,12 +43,9 @@ learning... building... repeating...
 
 ## 🛠️ Tech & Tools
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arch,bash,cpp,css,docker,kali,linux,mysql,npm,powershell,py,redhat&perline=6" alt="Tech Stack" />
+</p>
 
 ---
 

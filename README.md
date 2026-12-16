@@ -39,6 +39,24 @@ learning... building... repeating...
 
 <br clear="right">
 
+
+<hr>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/C5CodeLab/C5CodeLab/output/pacman-contribution-graph-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/C5CodeLab/C5CodeLab/output/pacman-contribution-graph.svg">
+  <img
+    alt="Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/C5CodeLab/C5CodeLab/output/pacman-contribution-graph.svg"
+    width="100%">
+</picture>
+
+<hr>
+
 ---
 
 ## 🛠️ Tech & Tools

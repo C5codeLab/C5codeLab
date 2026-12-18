@@ -66,20 +66,18 @@ learning... building... repeating...
 </p>
 
 ---
-
 ## 📊 GitHub Stats
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=M5CodeLab&show_icons=true" alt="C5codeLab's GitHub stats" width="48%"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=C5codeLab&show_icons=true" alt="C5codeLab's GitHub stats" width="48%"/>
 
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=M5CodeLab&layout=compact" alt="C5codeLab's top languages" width="48%"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=C5codeLab&layout=compact" alt="C5codeLab's top languages" width="48%"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=M5CodeLab&hide_border=true" alt="C5codeLab's streak stats" width="48%"/>
+<img src="https://streak-stats.demolab.com/?user=C5codeLab&hide_border=true" alt="C5codeLab's streak stats" width="48%"/>
 
 </div>
----
 
 ## 📬 Connect with me
 
